@@ -24,6 +24,10 @@ Alternatively, you can deploy manually using:
 npm run deploy
 ```
 
+**Note**: The manual deployment command (`npm run deploy`) uses the `gh-pages` package, which deploys to the `gh-pages` branch. For automatic deployment via GitHub Actions, the workflow is already configured to deploy to the `gh-pages` branch.
+
+The deployed site will be available at: https://leeroykahikki.github.io/max-botapi-help-bot-miniapp/
+
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
